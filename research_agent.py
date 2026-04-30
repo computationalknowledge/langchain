@@ -4,6 +4,9 @@ Demonstrates: Model-agnostic init, custom tools, external tools, memory, agent l
 
 From: The Intelligent Design - AI with Peter
 Blog: LangChain 2026: From Prompt Wrapper to Agent Engineering Platform
+
+Full lab instructions: 
+https://docs.google.com/document/d/1Gves-hIagKFEgtEMjs2tzwMpMSOTUiD-thSkem4EnZ0/edit?usp=sharing 
 """
 
 import os
